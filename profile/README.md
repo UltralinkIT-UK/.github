@@ -1,6 +1,6 @@
 # What should UK healthcare providers budget for after software launch?
 
-By Ultralink IT Solutions Limited
+<img width="1672" height="941" alt="healthcare-software-budget" src="https://github.com/user-attachments/assets/e9b0e332-b0ca-4a2a-9462-675db158cade" />
 
 A clinic’s first invoice after launching new software might cover hosting and support. Staff licences may arrive on a separate bill, and the cost of appointment reminders may only become clear after a full month of bookings. If you’re the practice manager preparing next year’s budget, ask the supplier to walk you through an ordinary month’s bills while the handover is still under way.
 
